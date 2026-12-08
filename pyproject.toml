@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "changecomposer"
+version = "0.1.0"
+description = "Scene-aware semantic mask editing and temporally consistent remote sensing image synthesis"
+readme = "README.md"
+license = {file = "LICENSE"}
+authors = [
+    {name = "Bo Huang"},
+    {name = "Yunpeng Bai"},
+    {name = "Wenlun Xu"},
+    {name = "Keyun Zhao"},
+    {name = "Qizhuo Han"},
+    {name = "Qingping Zheng"},
+    {name = "Ying Li"},
+]
+requires-python = ">=3.10,<3.13"
+dynamic = ["dependencies"]
+
+[project.scripts]
+changecomposer = "changecomposer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["changecomposer*", "musubi_tuner*"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[project.urls]
+Repository = "https://github.com/HuanBor/ChangeComposer"
+Documentation = "https://github.com/HuanBor/ChangeComposer#readme"
+Issues = "https://github.com/HuanBor/ChangeComposer/issues"

@@ -1,0 +1,22 @@
+{
+  "model_version": "klein-base-9b",
+  "paths": {
+    "dit": "weights/base/flux-2-klein-base-9b.safetensors",
+    "vae": "weights/base/ae.safetensors",
+    "text_encoder": "weights/base/text_encoder/model-00001-of-00004.safetensors",
+    "tokenizer": "weights/base/tokenizer",
+    "maskedit_lora": "weights/changecomposer/maskedit_1024.safetensors",
+    "mask2image_lora": "weights/changecomposer/mask2image_512.safetensors"
+  },
+  "inference": {
+    "image_size": [1024, 1024],
+    "infer_steps": 50,
+    "seed": 42,
+    "tcm_weight": 0.5,
+    "fp8_scaled": true,
+    "fp8_text_encoder": true,
+    "blocks_to_swap": 0
+  },
+  "training": {"network_dim": 64, "max_train_epochs": 16, "learning_rate": 0.0001},
+  "mask2image_prompt": "Generate a realistic overhead remote sensing image from the given semantic segmentation mask. Strictly preserve the spatial layout, object boundaries, and land-cover categories defined by the mask."
+}

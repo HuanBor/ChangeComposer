@@ -1,0 +1,12 @@
+[general]
+resolution = [1024, 1024]
+batch_size = 1
+num_repeats = 1
+enable_bucket = false
+bucket_no_upscale = false
+
+[[datasets]]
+image_jsonl_file = "data/mask2image/train.jsonl"
+cache_directory = "cache/mask2image_1024"
+no_resize_control = true
+control_resolution = [1024, 1024]

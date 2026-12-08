@@ -1,0 +1,20 @@
+# Install torch/torchvision for your GPU separately (see README).
+accelerate==1.6.0
+av==14.0.1
+bitsandbytes==0.49.2
+diffusers==0.32.1
+einops==0.7.0
+huggingface-hub==0.34.3
+opencv-python==4.10.0.84
+Pillow==12.1.1
+safetensors==0.4.5
+toml==0.10.2
+tqdm==4.67.1
+transformers==4.56.1
+voluptuous==0.15.2
+ftfy==6.3.1
+easydict==1.13
+sentencepiece==0.2.1
+numpy==2.2.6
+scipy==1.15.3
+openai==2.30.0

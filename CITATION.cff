@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use ChangeComposer in your research, please cite the accompanying AAAI 2027 paper."
+type: software
+repository-code: https://github.com/HuanBor/ChangeComposer
+title: ChangeComposer
+version: 0.1.0
+license: Apache-2.0
+authors:
+  - family-names: Huang
+    given-names: Bo
+  - family-names: Bai
+    given-names: Yunpeng
+  - family-names: Xu
+    given-names: Wenlun
+  - family-names: Zhao
+    given-names: Keyun
+  - family-names: Han
+    given-names: Qizhuo
+  - family-names: Zheng
+    given-names: Qingping
+  - family-names: Li
+    given-names: Ying
+preferred-citation:
+  type: conference-paper
+  title: "ChangeComposer: Composing Plausible Change Events for Temporally Coherent Change Detection Data Generation"
+  authors:
+    - family-names: Huang
+      given-names: Bo
+    - family-names: Bai
+      given-names: Yunpeng
+    - family-names: Xu
+      given-names: Wenlun
+    - family-names: Zhao
+      given-names: Keyun
+    - family-names: Han
+      given-names: Qizhuo
+    - family-names: Zheng
+      given-names: Qingping
+    - family-names: Li
+      given-names: Ying
+  collection-title: Proceedings of the AAAI Conference on Artificial Intelligence
+  year: 2027
